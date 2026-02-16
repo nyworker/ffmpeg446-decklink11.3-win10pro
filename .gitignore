@@ -1,0 +1,17 @@
+# Source archives
+*.tar.xz
+*.zip
+
+# Extracted source directories
+ffmpeg-4.4.6/
+Blackmagic DeckLink SDK 11.3/
+
+# Generated headers
+decklink-headers/
+
+# Build output
+ffmpeg-standalone/
+
+# MSYS2 installers
+*.exe
+*.msi
